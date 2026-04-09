@@ -1,10 +1,27 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>Hexagono</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decagono</title>
     <style>
+        .conteiner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
         .decagono-parte-superior {
+            width: 60px;
+            height: 0px;
+            border-left: 60px solid transparent;
+            border-right: 60px solid transparent;
+            border-bottom: 30px solid black;
+            margin-left: 30px;
+        }
+
+        .decagono-parte-meio-superior {
             width: 180px;
             height: 0px;
             border-left: 120px solid transparent;
@@ -12,13 +29,15 @@
             border-bottom: 130px solid black;
             margin-left: 30px;
         }
-        .decagono-parte-meio {
+
+        .decagono-parte-meio-inferior {
             width: 420px;
             height: 160px;
             margin-left: 30px;
             background-color: black;
             margin-left: 30px;
         }
+
         .decagono-parte-inferior {
             width: 180px;
             height: 0px;
@@ -29,10 +48,15 @@
         }
     </style>
 </head>
+
 <body>
     <h1>Decagono</h1>
-    <div class="decagono-parte-superior"></div>
-    <div class="decagono-parte-meio"></div>
-    <div class="decagono-parte-inferior"></div>
+    <div class="conteiner">
+        <div class="decagono-parte-superior"></div>
+        <div class="decagono-parte-meio-superior"></div>
+        <div class="decagono-parte-meio-inferior"></div>
+        <div class="decagono-parte-inferior"></div>
+    </div>
 </body>
+
 </html>
